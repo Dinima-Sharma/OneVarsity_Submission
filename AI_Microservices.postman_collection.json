@@ -1,0 +1,97 @@
+{
+  "info": {
+    "name": "AI Microservices",
+    "_postman_id": "12345-67890-abcd-efgh",
+    "description": "Postman collection for Assignment 1: AI Microservices with Flowise + LangChain",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/health",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "8000",
+          "path": ["health"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Text Summarization",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"text\": \"FastAPI is a modern web framework for building APIs quickly and efficiently in Python.\"\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/summarizer/summarize",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "8000",
+          "path": ["summarizer", "summarize"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Q&A over Documents",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"context\": \"Python is a high-level programming language.\",\n    \"question\": \"What type of programming language is Python?\"\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/qa/qa",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "8000",
+          "path": ["qa", "qa"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Dynamic Learning Path",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"goal\": \"Learn Machine Learning\",\n    \"current_level\": \"beginner\"\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/learning-path/learning-path",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "8000",
+          "path": ["learning-path", "learning-path"]
+        }
+      },
+      "response": []
+    }
+  ]
+}

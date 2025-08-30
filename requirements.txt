@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langchain
+langchain_community
+ollama
+streamlit
+pdfplumber
+python-docx
+python-multipart
+watchdog
